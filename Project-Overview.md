@@ -9,6 +9,9 @@ Motivation:
 
 - Learn to optimize performance on resource-constrained hardware.
 
+![image](https://github.com/user-attachments/assets/7dfd8844-10ec-4af3-b47f-d7f1b05b7cb9)
+
+
 # Target Build System
 I plan to use Buildroot for this project. Buildroot is lightweight and well-suited for creating a minimal Linux system for the Raspberry Pi 4, which is ideal for this image processing application. It allows for easy integration of OpenCV and other necessary libraries.
 
