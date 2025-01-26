@@ -71,9 +71,9 @@ I will reuse the Buildroot configuration from previous assignments to set up the
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot Repository will be hosted at https://github.com/[asabbagh4/buildroot-rpi4](https://github.com/asabbagh4/buildroot-rpi4)
+Buildroot Repository will be hosted at [asabbagh4/buildroot-rpi4](https://github.com/asabbagh4/buildroot-rpi4)
 
-rpi4 object tracking code will be hosted in in a repository at https://github.com/[asabbagh4/rpi4-object-tracking](https://github.com/asabbagh4/rpi4-object-tracking)
+rpi4 object tracking code will be hosted in in a repository at [asabbagh4/rpi4-object-tracking](https://github.com/asabbagh4/rpi4-object-tracking)
 
 ## Team project members:
 Abdul Alsabbagh: Sole contributor
