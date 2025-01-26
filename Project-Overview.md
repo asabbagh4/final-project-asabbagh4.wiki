@@ -1,40 +1,79 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+The goal of this project is to develop a real-time object detection and tracking system using a Raspberry Pi 4 and a Logitech C270 webcam. The system will detect and track a specific object (e.g., a colored ball, face, or custom object) in a live video stream and display the results on an HDMI monitor. The project leverages OpenCV for image processing and object detection, and it is designed to run efficiently on the Raspberry Pi 4 without requiring additional hardware.
+
+Motivation:
+
+- Gain hands-on experience with embedded systems and real-time image processing.
+
+- Explore computer vision techniques like object detection and tracking.
+
+- Learn to optimize performance on resource-constrained hardware.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+I plan to use Buildroot for this project. Buildroot is lightweight and well-suited for creating a minimal Linux system for the Raspberry Pi 4, which is ideal for this image processing application. It allows for easy integration of OpenCV and other necessary libraries.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+Hardware Platform: Raspberry Pi 4 (4GB RAM)
+Additional Hardware: Logitech C270 Webcam (USB), HDMI Monitor
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Support Details:
+
+The Raspberry Pi 4 is a powerful single-board computer capable of handling real-time image processing tasks.
+The Logitech C270 webcam is compatible with the Raspberry Pi and provides a 720p video stream, which is sufficient for this project.
+No additional hardware (e.g., AI accelerators) is required.
+
+I already own this hardware.
+
+Documentation:
+
+Raspberry Pi 4 Documentation: https://www.raspberrypi.com/documentation/
+
+Logitech C270 Webcam Compatibility: https://www.raspberrypi.com/documentation/accessories/camera.html
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+OpenCV: For image processing, object detection, and tracking.
+
+GitHub: https://github.com/opencv/opencv
+
+V4L2 (Video4Linux2): For low-level webcam configuration (if needed).
+
+Documentation: https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/v4l2.html
+
+Buildroot: For creating a minimal Linux system for the Raspberry Pi 4.
+
+GitHub: https://github.com/buildroot/buildroot
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+New Content
+Real-Time Object Detection and Tracking:
+
+Techniques like color-based detection, Haar Cascades, and lightweight ML models (e.g., MobileNet SSD).
+
+Tracking algorithms like MeanShift and CamShift.
+
+Performance Optimization:
+
+Reducing frame resolution, frame rate, and using multi-threading to improve performance on the Raspberry Pi 4.
+
+OpenCV Integration with Buildroot:
+
+Cross-compiling OpenCV for the Raspberry Pi 4 using Buildroot.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+I will reuse the Buildroot configuration from previous assignments to set up the Raspberry Pi 4 environment.
 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at https://github.com/[asabbagh4/buildroot-rpi4](https://github.com/asabbagh4/buildroot-rpi4)
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+rpi4 object tracking code will be hosted in in a repository at https://github.com/[asabbagh4/rpi4-object-tracking](https://github.com/asabbagh4/rpi4-object-tracking)
 
 ## Team project members:
-TBD: list members. List high level role in the project for each member
+Abdul Alsabbagh: Sole contributor
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-asabbagh4/wiki/Project-Schedule)
