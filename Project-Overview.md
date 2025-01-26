@@ -47,7 +47,7 @@ Buildroot: For creating a minimal Linux system for the Raspberry Pi 4.
 GitHub: https://github.com/buildroot/buildroot
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Planning to use assignment3 from the first course as a basis. However, most likely it won't be needed because rpi4 can be configured/built easily from the existing rpi4 deconfig file in buildroot repo.
 
 # New Content
 New Content
