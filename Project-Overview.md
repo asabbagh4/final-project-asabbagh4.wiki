@@ -78,4 +78,4 @@ rpi4 object tracking code will be hosted in in a repository at [asabbagh4/rpi4-o
 Abdul Alsabbagh: Sole contributor
 
 # Schedule Page
-[Project Schedule](https://github.com/cu-ecen-aeld/final-project-asabbagh4/wiki/Project-Schedule)
+[Project Schedule](https://github.com/users/asabbagh4/projects/1)
