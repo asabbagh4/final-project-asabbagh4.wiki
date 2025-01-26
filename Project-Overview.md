@@ -38,7 +38,7 @@ OpenCV: For image processing, object detection, and tracking.
 
 GitHub: https://github.com/opencv/opencv
 
-V4L2 (Video4Linux2): For low-level webcam configuration (if needed).
+V4L2 (Video4Linux2): For low-level webcam configuration.
 
 Documentation: https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/v4l2.html
 
