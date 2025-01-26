@@ -69,7 +69,6 @@ Cross-compiling OpenCV for the Raspberry Pi 4 using Buildroot.
 I will reuse the Buildroot configuration from previous assignments to set up the Raspberry Pi 4 environment.
 
 # Source Code Organization
-TBD: Modify the content below:
 
 Buildroot Repository will be hosted at [asabbagh4/buildroot-rpi4](https://github.com/asabbagh4/buildroot-rpi4)
 
