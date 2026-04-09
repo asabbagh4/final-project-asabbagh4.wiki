@@ -1,11 +1,9 @@
 # Overview
-The goal of this project is to develop a real-time object detection and tracking system using a Raspberry Pi 4 and a Logitech C270 webcam. The system will detect and track a specific object (e.g., a colored ball, face, or custom object) in a live video stream and display the results on an HDMI monitor. The project leverages OpenCV for image processing and object detection, and it is designed to run efficiently on the Raspberry Pi 4 without requiring additional hardware.
+The goal of this project is to develop a real-time analogue clock synchronizer that minimizes jitter. The system will capture frames at a rate of 10hz and ensure that, despite the clock sources being different, that time is captured and no glitches happen. The project utilizes C libraries and it is designed to run efficiently on the Raspberry Pi 4/5 without requiring additional hardware. The camera used is a Logitech C270 Webcam.
 
 Motivation:
 
 - Gain hands-on experience with embedded systems and real-time image processing.
-
-- Explore computer vision techniques like object detection and tracking.
 
 - Learn to optimize performance on resource-constrained hardware.
 
@@ -17,7 +15,7 @@ I plan to use Buildroot for this project. Buildroot is lightweight and well-suit
 
 # Hardware Platform
 Hardware Platform: Raspberry Pi 4 (4GB RAM)
-Additional Hardware: Logitech C270 Webcam (USB), HDMI Monitor
+Additional Hardware: Logitech C270 Webcam (USB)
 
 Support Details:
 
