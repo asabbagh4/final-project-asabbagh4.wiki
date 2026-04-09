@@ -73,7 +73,8 @@ Buildroot Repository will be hosted at [asabbagh4/buildroot-rpi4](https://github
 rpi4 object tracking code will be hosted in in a repository at [asabbagh4/rpi4-object-tracking](https://github.com/asabbagh4/rpi4-object-tracking)
 
 ## Team project members:
-Abdul Alsabbagh: Sole contributor
+Abdul Rahman Alsabbagh: Contributor
+Laye Tenumah: Contributor
 
 # Schedule Page
 [Project Schedule](https://github.com/users/asabbagh4/projects/1)
