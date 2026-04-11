@@ -1,5 +1,0 @@
-## Video Link:
-
-
-
-## Outline
