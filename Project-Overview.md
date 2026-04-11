@@ -7,11 +7,15 @@ Motivation:
 
 - Learn to optimize performance on resource-constrained hardware.
 
-![image](https://github.com/user-attachments/assets/7dfd8844-10ec-4af3-b47f-d7f1b05b7cb9)
+- Learn how to decouple different threads/tasks to enhance performance and avoid bottle-necks.
+
+
+<img width="2501" height="3222" alt="block_diagram" src="https://github.com/user-attachments/assets/e2e36478-3105-4189-9202-1e95fec16f2b" />
+
 
 
 # Target Build System
-I plan to use Buildroot for this project. Buildroot is lightweight and well-suited for creating a minimal Linux system for the Raspberry Pi 4, which is ideal for this image processing application. It allows for easy integration of OpenCV and other necessary libraries.
+We plan to use Yocto for this project.
 
 # Hardware Platform
 Hardware Platform: Raspberry Pi 4 (4GB RAM)
@@ -31,46 +35,39 @@ Raspberry Pi 4 Documentation: https://www.raspberrypi.com/documentation/
 
 Logitech C270 Webcam Compatibility: https://www.raspberrypi.com/documentation/accessories/camera.html
 
-# Open Source Projects Used
-OpenCV: For image processing, object detection, and tracking.
-
-GitHub: https://github.com/opencv/opencv
-
 V4L2 (Video4Linux2): For low-level webcam configuration.
 
 Documentation: https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/v4l2.html
 
-Buildroot: For creating a minimal Linux system for the Raspberry Pi 4.
+Yocto: For creating a minimal Linux system for the Raspberry Pi 4.
 
-GitHub: https://github.com/buildroot/buildroot
+https://github.com/yoctoproject
 
 # Previously Discussed Content
-Planning to use assignment3 from the first course as a basis. However, most likely it won't be needed because rpi4 can be configured/built easily from the existing rpi4 deconfig file in buildroot repo.
+Planning to use yocto assignment from the 2nd course as a basis.
 
 # New Content
 New Content
-Real-Time Object Detection and Tracking:
+Machine vision synchronome.
 
-Techniques like color-based detection, Haar Cascades, and lightweight ML models (e.g., MobileNet SSD).
+Techniques like threading, CPU-affinity, pre-emptive priority scheduling will be used.
 
-Tracking algorithms like MeanShift and CamShift.
 
 Performance Optimization:
 
-Reducing frame resolution, frame rate, and using multi-threading to improve performance on the Raspberry Pi 4.
+Decoupling the threads of frame acquisition, frame selection and frame writing to ensure optimized operation.
 
-OpenCV Integration with Buildroot:
-
-Cross-compiling OpenCV for the Raspberry Pi 4 using Buildroot.
 
 # Shared Material
-I will reuse the Buildroot configuration from previous assignments to set up the Raspberry Pi 4 environment.
+We will reuse the Yocto configuration from previous assignments to set up the Raspberry Pi 4 environment.
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [asabbagh4/buildroot-rpi4](https://github.com/asabbagh4/buildroot-rpi4)
+Yocto will be hosted in this repo that we're in right now. 
+https://github.com/cu-ecen-aeld/final-project-asabbagh4
 
-rpi4 object tracking code will be hosted in in a repository at [asabbagh4/rpi4-object-tracking](https://github.com/asabbagh4/rpi4-object-tracking)
+rpi4 machine vision synchronize app will be hosted in a repository at
+https://github.com/lt47/machine-vision-synchronome
 
 ## Team project members:
 Abdul Rahman Alsabbagh: Contributor
