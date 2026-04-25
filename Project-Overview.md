@@ -61,6 +61,19 @@ Decoupling the threads of frame acquisition, frame selection and frame writing t
 # Shared Material
 We will reuse the Yocto configuration from previous assignments to set up the Raspberry Pi 4 environment.
 
+# Open-Source Components Used
+
+This project builds on the following open-source projects:
+
+- [Yocto Project / Poky](https://www.yoctoproject.org/) — build system used to produce the custom Linux image for the Raspberry Pi 4.
+- [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi) — Yocto BSP layer providing Raspberry Pi 4 board support.
+- [meta-openembedded](https://github.com/openembedded/meta-openembedded) — collection of Yocto layers providing additional recipes and utilities.
+- [BusyBox](https://busybox.net/) — minimal Unix userland included in the generated image.
+- [Linux kernel](https://www.kernel.org/) — kernel running on the target, with the Raspberry Pi vendor patches applied via meta-raspberrypi.
+- [V4L2 (Video4Linux2)](https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/v4l2.html) — kernel API used by the synchronome application for webcam frame capture.
+- [GCC](https://gcc.gnu.org/) and **[glibc](https://www.gnu.org/software/libc/)** — toolchain and C library used to build the application.
+- [Docker](https://www.docker.com/) — used to provide a consistent Yocto build environment across host machines.
+
 # Source Code Organization
 
 Yocto will be hosted in this repo that we're in right now. 
