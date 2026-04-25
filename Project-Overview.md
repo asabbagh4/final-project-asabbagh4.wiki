@@ -74,4 +74,4 @@ Abdul Rahman Alsabbagh: Contributor
 Laye Tenumah: Contributor
 
 # Schedule Page
-[Project Schedule](https://github.com/users/asabbagh4/projects/1)
+[Project Schedule](https://github.com/users/asabbagh4/projects/2)
