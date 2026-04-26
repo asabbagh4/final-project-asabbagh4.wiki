@@ -2,19 +2,18 @@ Overview
 
 This page provide's an overview of Abdul Rahman Alsabbagh's contribution to the MV Synchronome Final Project
 
-Video Outline
+*Video Outline*
 
 See <TODO: insert link to video>
 
 The video demonstrates:
 
-Building the image
-Flashing the image
-Booting the image
-SSHing into the image
-Real-time frame capture, sequencer running on the image
+* Building the image.  
+* Booting the image.  
+* SSHing into the image.  
+* Running the custom sequencer application.  
 
-My most difficult challenge when implementing this project were:
+*My most difficult challenge when implementing this project were:*
 
 Challenge 1: Cross-Platform Yocto builds
 Cross-Platform Yocto builds. Yocto requires a case-sensitive linux environment. I have a Mac. So I had to use docker container.
@@ -25,9 +24,7 @@ The only linux native system I had was an old dual core PC from 2014. It worked 
 Challenge 3:
 SSHing into an image with no provision is a challenge. No keys, no password. I had to change things to login with an empty password and root.
 
-Lessons Learned
-
-The most important topics I learned from this project were:
+*Lessons Learned*
 
 Lesson 1:
 ROOTFS_POSTPROCESS_COMMAND is the right hook for image customization for things like host keys, sshd config, network config, and password resets all belong here rather than in a first-boot script. So that no different scripts would race at boot.
