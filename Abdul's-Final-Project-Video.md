@@ -8,10 +8,13 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
+* The recipe .bb file.
+* The Mac build file.
+* the verification file.
 * Building the image.  
 * Booting the image.  
 * SSHing into the image.  
-* Running the custom sequencer application.  
+* Running the custom sequencer application.
 
 *My most difficult challenge when implementing this project were:*
 
