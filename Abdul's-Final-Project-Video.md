@@ -22,9 +22,6 @@ Challenge 1: Cross-Platform Yocto builds
 Cross-Platform Yocto builds. Yocto requires a case-sensitive linux environment. I have a Mac. So I had to use docker container.
 
 Challenge 2:
-The only linux native system I had was an old dual core PC from 2014. It worked well but it was painfully slow. I used it to run the self-hosted runner as the Mac didn't work well as a self-hosted runner.
-
-Challenge 3:
 SSHing into an image with no provision is a challenge. No keys, no password. I had to change things to login with an empty password and root.
 
 *Lessons Learned*
@@ -34,6 +31,3 @@ ROOTFS_POSTPROCESS_COMMAND is the right hook for image customization for things 
 
 Lesson 2:
 A proper Yocto recipe pays for itself. The sequencer program required mounting a disk on RAM. This was already baked into sycnrhonome_git.bb, if I hadn't done so, I would have had to SSH into the image every time and mount the disk before running the program.
-
-Lesson 3:
-Branch hygiene matters. Early failures were because of submodules pointing at old or outdated commits.
