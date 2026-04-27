@@ -4,7 +4,7 @@ This page provide's an overview of Abdul Rahman Alsabbagh's contribution to the 
 
 *Video Outline*
 
-See <TODO: insert link to video>
+[Link to Video](https://drive.google.com/file/d/1B9aqgtqVeld5e5nwhc9PJn3mUWo2oCu7)
 
 The video demonstrates:
 
